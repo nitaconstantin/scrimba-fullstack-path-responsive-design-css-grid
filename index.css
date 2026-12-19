@@ -4,10 +4,30 @@ html, body {
     font-family: 'Manrope', sans-serif;
 }
 
+body {
+    margin: 1em;
+}
+
+/* =================
+    Layout
+   ================= */
+   
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+/* 
+Challenge:
+    1. Set up the "main" element as a grid container. 
+    2. Specify a template of one column with 1fr width.
+    3. Place 1em of space between each grid item. 
+*/
+}
+
 /* =================
     Article Card 
    ================= */
-   
+
 a:hover, a:focus {
     filter: brightness(0.9);
 }
@@ -77,4 +97,20 @@ img {
     width: 100%;
     border-top-left-radius: .2em;
     border-top-right-radius: .2em;
+}
+
+@media (min-width: 500px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .technology,
+    .health{
+        grid-column: span 2;
+    }
+
+    .nasa{
+        grid-row: span 2
+    }
+
 }
